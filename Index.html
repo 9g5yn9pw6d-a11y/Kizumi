@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>I'm Sorry ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background: linear-gradient(to right, #ff9a9e, #fad0c4);
+      color: #333;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .container {
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      width: 90%;
+      max-width: 400px;
+      text-align: center;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    h1 {
+      color: #ff4d6d;
+    }
+
+    p {
+      font-size: 16px;
+      line-height: 1.5;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      border: none;
+      background: #ff4d6d;
+      color: white;
+      border-radius: 20px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    button:hover {
+      background: #e8435c;
+    }
+
+    .page {
+      display: none;
+    }
+
+    .active {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Page 1 -->
+  <div id="page1" class="page active">
+    <h1>I'm Sorry ❤️</h1>
+    <p>
+      I know I made mistakes, and I truly regret hurting you.  
+      You mean more to me than my ego, my pride, or anything else.  
+      I never wanted to be the reason behind your sadness.
+    </p>
+    <p>
+      Please forgive me… I really miss us.
+    </p>
+    <button onclick="nextPage()">Next ➡️</button>
+  </div>
+
+  <!-- Page 2 -->
+  <div id="page2" class="page">
+    <h1>From My Heart 💔</h1>
+    <p>
+      Every moment without you feels incomplete.  
+      Your smile is my peace, your voice is my comfort.
+    </p>
+    <p>
+      I promise to be better, to understand you more,  
+      and to never take you for granted again.
+    </p>
+    <p>
+      I still love you… and I always will. ❤️
+    </p>
+  </div>
+
+</div>
+
+<script>
+  function nextPage() {
+    document.getElementById("page1").classList.remove("active");
+    document.getElementById("page2").classList.add("active");
+  }
+</script>
+
+</body>
+</html>
